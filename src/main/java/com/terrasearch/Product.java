@@ -1,5 +1,7 @@
 package com.terrasearch;
 
+import java.util.Objects;
+
 public class Product {
     private long id;
     private String name;
@@ -13,6 +15,7 @@ public class Product {
 
 
     public long getId() {
+
         return id;
     }
 
@@ -22,13 +25,17 @@ public class Product {
     }
 
     public double getPrice() {
+
         return price;
     }
 
 
     @Override
     public String toString() {
-        return "Product{id=" + id + ", name='" + name + "', price=" + price + "}";
+        return "Product{" +
+                "id=" + id + ", " +
+                "name='" + name + "', " +
+                "price=" + price + "}";
 
     }
 
